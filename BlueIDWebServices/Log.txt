@@ -1,0 +1,205 @@
+3/23/2020 5:40:01 PM **Error Excute csharp *** :  System.ArgumentException: String cannot be empty.
+Parameter name: entryName
+   at System.IO.Compression.ZipArchive.DoCreateEntry(String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in C:\Users\l3_jlee\Desktop\Repo\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 207
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in C:\Users\l3_jlee\Desktop\Repo\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 114
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in C:\Users\l3_jlee\Desktop\Repo\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 46
+6/4/2020 1:56:54 PM***  Upload to Azure error : Microsoft.WindowsAzure.Storage.StorageException: The remote server returned an error: (400) Bad Request. ---> System.Net.WebException: The remote server returned an error: (400) Bad Request.
+   at System.Net.HttpWebRequest.GetResponse()
+   at Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext)
+   --- End of inner exception stack trace ---
+   at Microsoft.WindowsAzure.Storage.Core.Executor.Executor.ExecuteSync[T](RESTCommand`1 cmd, IRetryPolicy policy, OperationContext operationContext)
+   at Microsoft.WindowsAzure.Storage.Blob.CloudBlockBlob.UploadFromStreamHelper(Stream source, Nullable`1 length, AccessCondition accessCondition, BlobRequestOptions options, OperationContext operationContext)
+   at Microsoft.WindowsAzure.Storage.Blob.CloudBlockBlob.UploadFromStream(Stream source, AccessCondition accessCondition, BlobRequestOptions options, OperationContext operationContext)
+   at BlueIDWebServices.UploadToAzure.saveToAzureStorage(String file, String BatchID) in C:\Users\l3_jlee\Desktop\Repo\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 250
+Request Information
+RequestID:6e5b4899-f01e-0067-6399-3a817e000000
+RequestDate:Thu, 04 Jun 2020 17:56:53 GMT
+StatusMessage:The account being accessed does not support http.
+ErrorCode:AccountRequiresHttps
+
+8/16/2021 1:29:43 PM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'C:\Program Files (x86)\IIS Express\ee9c4319-3017-4abe-bd32-c046305b71b1-AODA.pdf'.
+File name: 'C:\Program Files (x86)\IIS Express\ee9c4319-3017-4abe-bd32-c046305b71b1-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/16/2021 1:38:05 PM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'C:\Program Files (x86)\IIS Express\0a4e0972-c567-4b73-96ab-1414050d9bae-AODA.pdf'.
+File name: 'C:\Program Files (x86)\IIS Express\0a4e0972-c567-4b73-96ab-1414050d9bae-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 216
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/16/2021 1:42:44 PM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'C:\Program Files (x86)\IIS Express\6297984e-910a-4e11-a3f7-86f798162922-AODA.pdf'.
+File name: 'C:\Program Files (x86)\IIS Express\6297984e-910a-4e11-a3f7-86f798162922-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 216
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/16/2021 1:46:23 PM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'C:\Program Files (x86)\IIS Express\03e725d1-53b8-4a90-8b4a-f2f5a4d4c1b0-AODA.pdf'.
+File name: 'C:\Program Files (x86)\IIS Express\03e725d1-53b8-4a90-8b4a-f2f5a4d4c1b0-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 216
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/17/2021 2:19:57 PM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\30d14e6e-f524-43ae-b71d-40868d2de910-AODA.pdf'.
+File name: 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\30d14e6e-f524-43ae-b71d-40868d2de910-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/17/2021 3:33:27 PM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\c9381fd5-c748-4dac-9e9c-be52ba23e6ae-AODA.pdf'.
+File name: 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\c9381fd5-c748-4dac-9e9c-be52ba23e6ae-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/17/2021 3:47:34 PM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\b445f241-1190-4d6e-85a6-2166035b13ca-AODA.pdf'.
+File name: 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\b445f241-1190-4d6e-85a6-2166035b13ca-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/17/2021 4:00:22 PM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\1cc4c141-a764-47d0-a870-fee9674a9ebe-AODA.pdf'.
+File name: 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\1cc4c141-a764-47d0-a870-fee9674a9ebe-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/18/2021 9:30:56 AM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\c2022d35-0a89-47fe-aa2a-be40f3ef10b0-AODA.pdf'.
+File name: 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\c2022d35-0a89-47fe-aa2a-be40f3ef10b0-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/18/2021 10:02:34 AM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\6e4282cb-4389-415b-9ace-6e7d2a8eb906-AODA.pdf'.
+File name: 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\6e4282cb-4389-415b-9ace-6e7d2a8eb906-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/18/2021 10:22:27 AM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\38fc49ea-6d93-44fe-92a2-00430dc222ef-AODA.pdf'.
+File name: 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\38fc49ea-6d93-44fe-92a2-00430dc222ef-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/18/2021 10:30:09 AM **Error Excute csharp *** :  System.IO.FileNotFoundException: Could not find file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\f2e6b009-f250-4c14-ab8a-2ef434937297-AODA.pdf'.
+File name: 'F:\ENV_PUBLISHER\ServicesDev\Webservice\cache\pdf\f2e6b009-f250-4c14-ab8a-2ef434937297-AODA.pdf'
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.IO.Compression.ZipFileExtensions.DoCreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName, Nullable`1 compressionLevel)
+   at System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(ZipArchive destination, String sourceFileName, String entryName)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 213
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 116
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 48
+8/25/2021 2:48:07 PM **Error Excute csharp *** :  System.IO.IOException: F:\ENV_PUBLISHER\ServicesDev\Webservice\2021-08-25\book\output\5f06158f-e192-4347-97a5-7da9a5c6ed6a-AODA.pdf not found as file or resource.
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(String filename)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 219
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 120
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 52
+8/25/2021 2:50:24 PM **Error Excute csharp *** :  System.IO.IOException: F:\ENV_PUBLISHER\ServicesDev\Webservice\2021-08-25\book\output\24fa8645-db79-4a92-b6d4-1ca1513cfcc2-AODA.pdf not found as file or resource.
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(String filename)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 219
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 120
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 52
+8/25/2021 2:56:26 PM **Error Excute csharp *** :  System.IO.IOException: F:\ENV_PUBLISHER\ServicesDev\Webservice\2021-08-25\book\output\9a51a7ee-4cbb-4971-b618-ecf46671ca2f-AODA.pdf not found as file or resource.
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(String filename)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 219
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 120
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 52
+8/25/2021 2:59:19 PM **Error Excute csharp *** :  System.IO.IOException: F:\ENV_PUBLISHER\ServicesDev\Webservice\2021-08-25\book\output\480098cf-40d2-4ab7-b22f-dde6d5d04d99-AODA.pdf not found as file or resource.
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(String filename)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 219
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 120
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 52
+8/27/2021 2:03:22 PM **Error Excute csharp *** :  System.IO.IOException: The process cannot access the file 'F:\ENV_PUBLISHER\ServicesDev\Webservice\2021-08-27\book\output\aabf07b6-36e6-4c8b-90ef-10a179007b19-AODA.pdf' because it is being used by another process.
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at iTextSharp.text.io.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(String filename)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 219
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 120
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 52
+8/27/2021 2:05:47 PM **Error Excute csharp *** :  iTextSharp.text.exceptions.InvalidPdfException: PDF header signature not found.
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, IRandomAccessSource byteSource)
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(String filename)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 219
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 120
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 52
+8/27/2021 2:35:31 PM **Error Excute csharp *** :  iTextSharp.text.exceptions.InvalidPdfException: PDF header signature not found.
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, IRandomAccessSource byteSource)
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(String filename)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 219
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 120
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 52
+8/27/2021 3:46:02 PM **Error Excute csharp *** :  iTextSharp.text.exceptions.InvalidPdfException: PDF header signature not found.
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, IRandomAccessSource byteSource)
+   at iTextSharp.text.pdf.PdfReader..ctor(ReaderProperties properties, String filename)
+   at iTextSharp.text.pdf.PdfReader..ctor(String filename)
+   at BlueIDWebServices.UploadToAzure.CreateZip() in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 219
+   at BlueIDWebServices.UploadToAzure.run(String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 120
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 52

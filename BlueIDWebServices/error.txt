@@ -1,0 +1,88 @@
+20200226_0316 - CompressPDF error System.InvalidOperationException: Use PdfStamper.getUnderContent() or PdfStamper.getOverContent()
+   at iTextSharp.text.pdf.PdfStamperImp.get_DirectContent()
+   at iTextSharp.text.pdf.PdfDocument.get_PageEmpty()
+   at iTextSharp.text.pdf.PdfDocument.Close()
+   at iTextSharp.text.pdf.PdfWriter.Close()
+   at BlueIDWebServices.Code.Utilities.CompressPDF(String inputFile, String outputFile)
+20210818_0930 - Error - Upload to Azure error: F:\ENV_PUBLISHER\ServicesDev\Webservice\2021-08-18\package\input\d943f2a8-c632-4648-9bae-0a0afea8f1a5.UploadToAzure.properties * ***System.IO.IOException: The process cannot access the file 'D:\repos\PublisherWS\BlueIDWebServices\Log.txt' because it is being used by another process.
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at System.IO.File.AppendText(String path)
+   at BlueIDWebServices.UploadToAzure.Excute(String args, String BatchID) in D:\repos\PublisherWS\BlueIDWebServices\UploadToAzure.cs:line 60
+   at BlueIDWebServices.Services.BatchRequest(XmlDocument requestXml, Boolean runAsynchronously) in D:\repos\PublisherWS\BlueIDWebServices\Services.asmx.cs:line 264
+20210903_0944 Error while calling Crawford API GatewayTimeout - Gateway Time-out
+20210903_0944 Error while calling Crawford API: The remote name could not be resolved: 'pat-emailsvc.distributech.ca'-   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at BlueIDWebServices.SendGridWS.EmailService.Send(EmailMessage emailMessage) in D:\repos\PublisherWS\BlueIDWebServices\Web References\SendGridWS\Reference.cs:line 79
+   at BlueIDWebServices.Code.Utilities.SendEmail(String batchID, String ErrorMessage) in D:\repos\PublisherWS\BlueIDWebServices\Code\Utilities.cs:line 361
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 41
+20210903_0945 Error while calling Crawford API GatewayTimeout - Gateway Time-out
+20210903_0945 Error while calling Crawford API: The remote name could not be resolved: 'pat-emailsvc.distributech.ca'-   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at BlueIDWebServices.SendGridWS.EmailService.Send(EmailMessage emailMessage) in D:\repos\PublisherWS\BlueIDWebServices\Web References\SendGridWS\Reference.cs:line 79
+   at BlueIDWebServices.Code.Utilities.SendEmail(String batchID, String ErrorMessage) in D:\repos\PublisherWS\BlueIDWebServices\Code\Utilities.cs:line 361
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 41
+20210916_1023 Error while calling Crawford API for batch id: 42815 - One or more errors occurred.-   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at System.Threading.Tasks.Task`1.get_Result()
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 32
+20210916_1024 Error while calling Crawford API for batch id: 1 - One or more errors occurred.-   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at System.Threading.Tasks.Task`1.get_Result()
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 32
+20210917_0313 Error while calling Crawford API for batch id: 42816 - One or more errors occurred.-   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at System.Threading.Tasks.Task`1.get_Result()
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 32
+20210917_0313 Error while calling Crawford API for batch id: 1 - One or more errors occurred.-   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at System.Threading.Tasks.Task`1.get_Result()
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 32
+20211103_0323 Error while calling Crawford API for batchid: 1 - PartialContent - Partial Content
+20211103_0323 Error while calling Crawford API for batch id: 1 - The remote name could not be resolved: 'qa-emailsvc.distributech.ca'-   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at BlueIDWebServices.SendGridWS.EmailService.Send(EmailMessage emailMessage) in D:\repos\PublisherWS\BlueIDWebServices\Web References\SendGridWS\Reference.cs:line 79
+   at BlueIDWebServices.Code.Utilities.SendEmail(String batchID, String ErrorMessage) in D:\repos\PublisherWS\BlueIDWebServices\Code\Utilities.cs:line 361
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 41
+20211105_1250 Error while calling Crawford API for batchid: 42975 - PartialContent - Partial Content
+20211105_1250 Error while calling Crawford API for batch id: 42975 - The remote name could not be resolved: 'qa-emailsvc.distributech.ca'-   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at BlueIDWebServices.SendGridWS.EmailService.Send(EmailMessage emailMessage) in D:\repos\PublisherWS\BlueIDWebServices\Web References\SendGridWS\Reference.cs:line 79
+   at BlueIDWebServices.Code.Utilities.SendEmail(String batchID, String ErrorMessage) in D:\repos\PublisherWS\BlueIDWebServices\Code\Utilities.cs:line 361
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 41
+20211108_0135 Error while calling Crawford API for batchid: 42977 - PartialContent - Partial Content
+20211108_0135 Error while calling Crawford API for batch id: 42977 - The remote name could not be resolved: 'qa-emailsvc.distributech.ca'-   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at BlueIDWebServices.SendGridWS.EmailService.Send(EmailMessage emailMessage) in D:\repos\PublisherWS\BlueIDWebServices\Web References\SendGridWS\Reference.cs:line 79
+   at BlueIDWebServices.Code.Utilities.SendEmail(String batchID, String ErrorMessage) in D:\repos\PublisherWS\BlueIDWebServices\Code\Utilities.cs:line 361
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 41
+20211108_0136 Error while calling Crawford API for batchid: 1 - PartialContent - Partial Content
+20211108_0136 Error while calling Crawford API for batch id: 1 - The remote name could not be resolved: 'qa-emailsvc.distributech.ca'-   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at BlueIDWebServices.SendGridWS.EmailService.Send(EmailMessage emailMessage) in D:\repos\PublisherWS\BlueIDWebServices\Web References\SendGridWS\Reference.cs:line 79
+   at BlueIDWebServices.Code.Utilities.SendEmail(String batchID, String ErrorMessage) in D:\repos\PublisherWS\BlueIDWebServices\Code\Utilities.cs:line 361
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 41
+20211108_0235 Error while calling Crawford API for batchid: 1 - PartialContent - Partial Content
+20211108_0235 Error while calling Crawford API for batch id: 1 - The remote name could not be resolved: 'qa-emailsvc.distributech.ca'-   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at BlueIDWebServices.SendGridWS.EmailService.Send(EmailMessage emailMessage) in D:\repos\PublisherWS\BlueIDWebServices\Web References\SendGridWS\Reference.cs:line 79
+   at BlueIDWebServices.Code.Utilities.SendEmail(String batchID, String ErrorMessage) in D:\repos\PublisherWS\BlueIDWebServices\Code\Utilities.cs:line 361
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 41
+20211108_0236 Error while calling Crawford API for batchid: 1 - PartialContent - Partial Content
+20211108_0236 Error while calling Crawford API for batch id: 1 - The remote name could not be resolved: 'qa-emailsvc.distributech.ca'-   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at BlueIDWebServices.SendGridWS.EmailService.Send(EmailMessage emailMessage) in D:\repos\PublisherWS\BlueIDWebServices\Web References\SendGridWS\Reference.cs:line 79
+   at BlueIDWebServices.Code.Utilities.SendEmail(String batchID, String ErrorMessage) in D:\repos\PublisherWS\BlueIDWebServices\Code\Utilities.cs:line 361
+   at BlueIDWebServices.Process.CrawfordAPI.ConvertToAODAPdf(String pdfFileJson, String batchId) in D:\repos\PublisherWS\BlueIDWebServices\Process\CrawfordAPI.cs:line 41
